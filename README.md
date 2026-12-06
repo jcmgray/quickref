@@ -1,18 +1,18 @@
-# Quick reference
+# Quick reference (quickref)
 
-A project's quick reference sits between tutorials and API reference. It gives short answers about using or contributing to the project. Write primarily for agents: they should be able to search the Markdown and answer a question from one entry. Keep the same entries easy for people to browse and read.
+A project's quickref sits between tutorials and API reference. It gives short answers about using or contributing to the project. Write primarily for agents: they should be able to search the Markdown and answer a question from one entry. Keep the same entries easy for people to browse and read.
 
 ## Set it up
 
-1. Start with `docs/quick-reference/index.md`. Link to it from the docs index. In `AGENTS.md`, include a pointer such as `For tasks, concepts, troubleshooting, and design decisions, see the [quick reference](docs/quick-reference/index.md). Update affected entries in the same change.`
-2. Move task-specific answers from `AGENTS.md` into the quick reference. Keep instructions an agent needs up front in `AGENTS.md`. Collect other recurring questions from support threads, issues, code reviews, and agent conversations.
+1. Use `docs/quickref/index.md` as the standard quickref entry point. Link to it from the docs index. In `AGENTS.md`, include a pointer such as `For tasks, concepts, troubleshooting, and design decisions, see the [quickref](docs/quickref/index.md). Update affected entries in the same change.`
+2. Move task-specific answers from `AGENTS.md` into the quickref. Keep instructions an agent needs up front in `AGENTS.md`. Collect other recurring questions from support threads, issues, code reviews, and agent conversations.
 3. Organize entries by topic, adding subtopics where useful. Under **Contractions → Path reuse**, for example, group “Save a contraction path” with “Reuse a path for a new network”. Keep related user and contributor entries together. Mark contributor-only scope in the heading or first sentence.
 4. Start with nested Markdown headings. Let each branch grow into a page or a directory as needed. Give each directory a short index with a link and one-line summary for each immediate topic or entry.
 5. Give each entry one home. From other branches, use a descriptive relative link such as `[Save a contraction path](contractions.md#save-a-contraction-path)`. On a rendered page the fragment selects the heading. An agent fetching raw Markdown gets the whole file and locates the heading within it.
 
 ## Publish it
 
-If the project hosts docs, link to the quick reference from the README and, where applicable, the package description and top-level module docstring. Serve raw Markdown alongside rendered pages. List the raw URLs in `llms.txt` at the site root or under the project's docs path. Link to it from the docs index.
+If the project hosts docs, link to the quickref from the README and, where applicable, the package description and top-level module docstring. Serve raw Markdown alongside rendered pages. List the raw URLs in `llms.txt` at the site root or under the project's docs path. Link to it from the docs index.
 
 In Sphinx, include the pages in a toctree. Enable `html_copy_source` and set `html_sourcelink_suffix = ""` so files in `_sources` keep their `.md` names and relative links. With MyST, set `myst_heading_anchors` deep enough for entry headings (for example, `6`).
 
