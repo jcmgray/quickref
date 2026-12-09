@@ -1,6 +1,6 @@
 # Quick reference (quickref)
 
-This spec is maintained at <PUBLIC-URL>. Projects keep a copy, which may be out of date, so check there for updates.
+This spec is maintained at https://github.com/jcmgray/quickref. Projects keep a copy, which may be out of date, so check there for updates.
 
 A project's quickref sits between tutorials and API reference. It gives short answers about using or developing the project. Write primarily for agents: they should be able to search the Markdown and answer a question from one entry. Keep the same entries easy for people to browse and read. Call it quickref everywhere, in prose, headings, paths and URLs, so the name signals this format.
 
